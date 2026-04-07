@@ -30,6 +30,7 @@ from ppmat.models.common.graph_converter import CrystalNN
 from ppmat.models.common.graph_converter import FindPointsInSpheres
 from ppmat.models.common.graph_converter import MolecularGraphConverter
 from ppmat.models.diffcsp.diffcsp import DiffCSP
+from ppmat.models.dm2.dm2 import DM2
 from ppmat.models.diffnmr.diffnmr import DiffNMR
 from ppmat.models.diffnmr.diffnmr import DiffPrior
 from ppmat.models.diffnmr.diffnmr import MolecularGraphFormer
@@ -67,6 +68,7 @@ __all__ = [
     "DiffNMR",
     "InfGCN",
     "MatENO",
+    "DM2",
 ]
 
 # Warning: The key of the dictionary must be consistent with the file name of the value
